@@ -5,6 +5,8 @@ import os
 import base64
 
 # ========== 配置区域 ==========
+# 注意：不要把 key 写死在这里。这个文件历史上提交过明文 key；
+# 如果那份代码推送过，请到服务商后台吊销重发——改代码不等于吊销。
 API_KEY = os.environ.get("AGNES_API_KEY", "").strip()
 if not API_KEY:
     sys.exit("AGNES_API_KEY is not set. Export it before running, e.g. "
